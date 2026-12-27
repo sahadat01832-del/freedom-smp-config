@@ -25,10 +25,10 @@
       "pinned": true
     }
   ],
-  "pc_version": "2.6.0",
-  "pc_windows_url": "https://github.com/sahadat01832-del/freedom-smp-config/releases/download/pc-v2.6.0/Freedom-SMP-Launcher-v2.6.0-windows-x64.zip",
-  "pc_linux_url": "https://github.com/sahadat01832-del/freedom-smp-config/releases/download/pc-v2.6.0/Freedom-SMP-Launcher-v2.6.0-linux-x64.tar.gz",
-  "pc_windows_sha256": "9e130b63768e1374cb48a68d0f9683118ec5a71aa5449b184a65c4d9051f0247",
-  "pc_linux_sha256": "da485423fea6cc2b8c127e96a385e34416fa62bee3cd20f72d2ffbfb7f54e20e",
-  "pc_changelog": "Freedom SMP Launcher PC Edition v2.6.0 (Windows x64 & Linux x64 glibc 2.35+) \u2014 100% independent 1-Click Mojang Downloader (<90 MB, no Java or external launcher needed), redesigned flagship Obsidian-Navy UI with illustrated hero banner, Java .zip (Iris/OptiFine) + Freedom Native shaders, 4 GB Low-RAM auto-tuning & full Android cross-play parity."
+  "pc_version": "2.7.0",
+  "pc_windows_url": "https://github.com/sahadat01832-del/freedom-smp-config/releases/download/pc-v2.7.0/Freedom-SMP-Launcher-v2.7.0-windows-x64.zip",
+  "pc_linux_url": "https://github.com/sahadat01832-del/freedom-smp-config/releases/download/pc-v2.7.0/Freedom-SMP-Launcher-v2.7.0-linux-x64.tar.gz",
+  "pc_windows_sha256": "57365114bdaed03b2e550d72af0d1dbd5fba6f471590eed3909d0ba9261fbd4b",
+  "pc_linux_sha256": "c30ba3cb6607ddc6fb7b91dfc1824358414d00c542326c45a6f07eac8c7902f6",
+  "pc_changelog": "Freedom SMP Launcher PC Edition v2.7.0 (Windows x64 & Linux x64 glibc 2.35+) \u2014 High-FPS defaults (Mailbox uncapped, Entity Culling & Shadow Cache ON, Fast shadowless shader), 1-click MAX FPS / Balanced / Shadows bar, floating F \u00b7 Hub button, M3 Expressive wavy progress & transitions, 1-click Mojang downloader & Java .zip shaders."
 }
