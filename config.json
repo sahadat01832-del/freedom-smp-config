@@ -25,10 +25,10 @@
       "pinned": true
     }
   ],
-  "pc_version": "2.5.2",
-  "pc_windows_url": "https://github.com/sahadat01832-del/freedom-smp-config/releases/download/pc-v2.5.2/Freedom-SMP-Launcher-v2.5.2-windows-x64.zip",
-  "pc_linux_url": "https://github.com/sahadat01832-del/freedom-smp-config/releases/download/pc-v2.5.2/Freedom-SMP-Launcher-v2.5.2-linux-x64.tar.gz",
-  "pc_windows_sha256": "091c21bc08113cb8baad04e86afec74cea854e0ee3bfb1e77145e5dd2782306e",
-  "pc_linux_sha256": "1f2424745ea439b88ed83a5a4e552c6ead197374bd756061f0c775339bf3073a",
-  "pc_changelog": "Freedom SMP Launcher PC Edition v2.5.2 (Windows x64 & Linux x64 glibc 2.35+) — Fixes 'EventLoop can't be recreated' crash when clicking PLAY FREEDOM SMP from the Obsidian launcher lobby; cleanly hands off settings, shaders, mods, skins & voice to the game process."
+  "pc_version": "2.5.3",
+  "pc_windows_url": "https://github.com/sahadat01832-del/freedom-smp-config/releases/download/pc-v2.5.3/Freedom-SMP-Launcher-v2.5.3-windows-x64.zip",
+  "pc_linux_url": "https://github.com/sahadat01832-del/freedom-smp-config/releases/download/pc-v2.5.3/Freedom-SMP-Launcher-v2.5.3-linux-x64.tar.gz",
+  "pc_windows_sha256": "e0b0d1da513ac58b60c18706f7f270680a2f30b9bc3d5056d2fe66d2f447cbf0",
+  "pc_linux_sha256": "ea01114b7e70b18771cfb4f309a9fe5ac78c15860d24a188b24b876cabd1b9b8",
+  "pc_changelog": "Freedom SMP Launcher PC Edition v2.5.3 (Windows x64 & Linux x64 glibc 2.35+) — Windows no-console GUI, %APPDATA%/%LOCALAPPDATA% auto-detect, real folder picker, 4 GB Low-RAM auto-tuning, idle CPU/GPU fix, audit bug/security fixes & Freedom Security Hub reporting (device info, active server, playtime & crash uploader)."
 }
