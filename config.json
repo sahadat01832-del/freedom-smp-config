@@ -6,7 +6,7 @@
   "direct_apk_url": "https://github.com/sahadat01832-del/freedom-smp-config/releases/download/v2.5.2/Freedom-SMP-Launcher-v2.5.2-arm64-v8a-release.apk",
   "apk_download_url": "https://github.com/sahadat01832-del/freedom-smp-config/releases/download/v2.5.2/Freedom-SMP-Launcher-v2.5.2-arm64-v8a-release.apk",
   "apk_sha256": "a029d150b3aefe72343b1acd49fef1a6c05d677f8ed91aae49c412f92402e516",
-  "update_changelog": "Freedom SMP Launcher v2.5.2 (43) — Hotfix for OpenGL ES / PowerVR GE8320 Freedom Material shader crash (Naga GLSL emits sampler2D for texelFetch depth reads and textureGrad for ES shadow lod 0; zero quality or speed loss), plus everything in v2.5.1 and v2.5.0.",
+  "update_changelog": "Freedom SMP Launcher v2.5.2 (43) \u2014 Hotfix for OpenGL ES / PowerVR GE8320 Freedom Material shader crash (Naga GLSL emits sampler2D for texelFetch depth reads and textureGrad for ES shadow lod 0; zero quality or speed loss), plus everything in v2.5.1 and v2.5.0.",
   "maintenance": false,
   "maintenance_message": "Freedom SMP server maintenance cholche. Kisu somoy por abar try korun!",
   "announcement": "Freedom SMP v2.5.2 hotfix is live! Fixes OpenGL ES / PowerVR Freedom Material shader crash with zero quality or FPS loss.",
@@ -25,10 +25,10 @@
       "pinned": true
     }
   ],
-  "pc_version": "2.5.3",
-  "pc_windows_url": "https://github.com/sahadat01832-del/freedom-smp-config/releases/download/pc-v2.5.3/Freedom-SMP-Launcher-v2.5.3-windows-x64.zip",
-  "pc_linux_url": "https://github.com/sahadat01832-del/freedom-smp-config/releases/download/pc-v2.5.3/Freedom-SMP-Launcher-v2.5.3-linux-x64.tar.gz",
-  "pc_windows_sha256": "e0b0d1da513ac58b60c18706f7f270680a2f30b9bc3d5056d2fe66d2f447cbf0",
-  "pc_linux_sha256": "ea01114b7e70b18771cfb4f309a9fe5ac78c15860d24a188b24b876cabd1b9b8",
-  "pc_changelog": "Freedom SMP Launcher PC Edition v2.5.3 (Windows x64 & Linux x64 glibc 2.35+) — Windows no-console GUI, %APPDATA%/%LOCALAPPDATA% auto-detect, real folder picker, 4 GB Low-RAM auto-tuning, idle CPU/GPU fix, audit bug/security fixes & Freedom Security Hub reporting (device info, active server, playtime & crash uploader)."
+  "pc_version": "2.6.0",
+  "pc_windows_url": "https://github.com/sahadat01832-del/freedom-smp-config/releases/download/pc-v2.6.0/Freedom-SMP-Launcher-v2.6.0-windows-x64.zip",
+  "pc_linux_url": "https://github.com/sahadat01832-del/freedom-smp-config/releases/download/pc-v2.6.0/Freedom-SMP-Launcher-v2.6.0-linux-x64.tar.gz",
+  "pc_windows_sha256": "9e130b63768e1374cb48a68d0f9683118ec5a71aa5449b184a65c4d9051f0247",
+  "pc_linux_sha256": "da485423fea6cc2b8c127e96a385e34416fa62bee3cd20f72d2ffbfb7f54e20e",
+  "pc_changelog": "Freedom SMP Launcher PC Edition v2.6.0 (Windows x64 & Linux x64 glibc 2.35+) \u2014 100% independent 1-Click Mojang Downloader (<90 MB, no Java or external launcher needed), redesigned flagship Obsidian-Navy UI with illustrated hero banner, Java .zip (Iris/OptiFine) + Freedom Native shaders, 4 GB Low-RAM auto-tuning & full Android cross-play parity."
 }
