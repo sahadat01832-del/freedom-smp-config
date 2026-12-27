@@ -25,10 +25,10 @@
       "pinned": true
     }
   ],
-  "pc_version": "2.5.1",
-  "pc_windows_url": "https://github.com/sahadat01832-del/freedom-smp-config/releases/download/pc-v2.5.1/Freedom-SMP-Launcher-v2.5.1-windows-x64.zip",
-  "pc_linux_url": "https://github.com/sahadat01832-del/freedom-smp-config/releases/download/pc-v2.5.1/Freedom-SMP-Launcher-v2.5.1-linux-x64.tar.gz",
-  "pc_windows_sha256": "675ddb528974b94d4b6cc4e228b24663cdd298a2422d17b9d288353b17d4ef7f",
-  "pc_linux_sha256": "d31045972955fd06da44b6166086b6737af0f842c09fac47aaf0592831b171ab",
-  "pc_changelog": "Freedom SMP Launcher PC Edition v2.5.1 (Windows x64 & Linux x64 glibc 2.35+) — Native Rust Obsidian launcher, bundled Freedom Native Shader (Fast/Balanced/Ultra, Reimagined/Unbound/Spooky), 30 skins + custom PNG, official mods, Freedom Hub (Right Shift/F8) with Smart Shop, Trade, Teams, Admin Panel, per-server isolation, 3D/Team Voice (V/M), 2D/2.5D Map (N) & XYZ HUD."
+  "pc_version": "2.5.2",
+  "pc_windows_url": "https://github.com/sahadat01832-del/freedom-smp-config/releases/download/pc-v2.5.2/Freedom-SMP-Launcher-v2.5.2-windows-x64.zip",
+  "pc_linux_url": "https://github.com/sahadat01832-del/freedom-smp-config/releases/download/pc-v2.5.2/Freedom-SMP-Launcher-v2.5.2-linux-x64.tar.gz",
+  "pc_windows_sha256": "091c21bc08113cb8baad04e86afec74cea854e0ee3bfb1e77145e5dd2782306e",
+  "pc_linux_sha256": "1f2424745ea439b88ed83a5a4e552c6ead197374bd756061f0c775339bf3073a",
+  "pc_changelog": "Freedom SMP Launcher PC Edition v2.5.2 (Windows x64 & Linux x64 glibc 2.35+) — Fixes 'EventLoop can't be recreated' crash when clicking PLAY FREEDOM SMP from the Obsidian launcher lobby; cleanly hands off settings, shaders, mods, skins & voice to the game process."
 }
