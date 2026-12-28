@@ -1,0 +1,260 @@
+{
+  "schema_version": 1,
+  "manifest_version": "2026-12-28.3d.1",
+  "release_tag": "models-v1",
+  "cache_root": "https://github.com/sahadat01832-del/freedom-smp-config/releases/download/models-v1",
+  "models": [
+    {
+      "id": "chisa",
+      "name": "Chisa",
+      "category": "avatar",
+      "scale": 1.0,
+      "y_offset": 0.0,
+      "yaw_offset_deg": 0.0,
+      "fallback_2d_skin": "chisa",
+      "fallback_2d_texture": "freedom:waifu/chisa",
+      "lod": {
+        "low": {
+          "url": "https://github.com/sahadat01832-del/freedom-smp-config/releases/download/models-v1/chisa_low.glb",
+          "sha256": "",
+          "max_tris": 6000,
+          "tex_px": 512,
+          "max_bones": 64
+        },
+        "med": {
+          "url": "https://github.com/sahadat01832-del/freedom-smp-config/releases/download/models-v1/chisa_med.glb",
+          "sha256": "",
+          "max_tris": 18000,
+          "tex_px": 1024,
+          "max_bones": 64
+        },
+        "high": {
+          "url": "https://github.com/sahadat01832-del/freedom-smp-config/releases/download/models-v1/chisa_high.glb",
+          "sha256": "",
+          "max_tris": 35000,
+          "tex_px": 2048,
+          "max_bones": 64
+        }
+      },
+      "animations": {
+        "idle": "idle",
+        "walk": "walk",
+        "run": "run",
+        "jump": "jump",
+        "attack": "attack",
+        "sneak": "sneak",
+        "procedural_fallback": true
+      }
+    },
+    {
+      "id": "zhongli",
+      "name": "Zhongli",
+      "category": "avatar",
+      "scale": 1.0,
+      "y_offset": 0.0,
+      "yaw_offset_deg": 0.0,
+      "fallback_2d_skin": "zhongli",
+      "fallback_2d_texture": "freedom:waifu/zhongli",
+      "lod": {
+        "low": {
+          "url": "https://github.com/sahadat01832-del/freedom-smp-config/releases/download/models-v1/zhongli_low.glb",
+          "sha256": "",
+          "max_tris": 6000,
+          "tex_px": 512,
+          "max_bones": 64
+        },
+        "med": {
+          "url": "https://github.com/sahadat01832-del/freedom-smp-config/releases/download/models-v1/zhongli_med.glb",
+          "sha256": "",
+          "max_tris": 18000,
+          "tex_px": 1024,
+          "max_bones": 64
+        },
+        "high": {
+          "url": "https://github.com/sahadat01832-del/freedom-smp-config/releases/download/models-v1/zhongli_high.glb",
+          "sha256": "",
+          "max_tris": 35000,
+          "tex_px": 2048,
+          "max_bones": 64
+        }
+      },
+      "animations": {
+        "idle": "idle",
+        "walk": "walk",
+        "run": "run",
+        "jump": "jump",
+        "attack": "attack",
+        "sneak": "sneak",
+        "procedural_fallback": true
+      }
+    },
+    {
+      "id": "2b",
+      "name": "2B",
+      "category": "avatar",
+      "scale": 1.0,
+      "y_offset": 0.0,
+      "yaw_offset_deg": 0.0,
+      "fallback_2d_skin": "2bskin",
+      "fallback_2d_texture": "freedom:waifu/2b",
+      "lod": {
+        "low": {
+          "url": "https://github.com/sahadat01832-del/freedom-smp-config/releases/download/models-v1/2b_low.glb",
+          "sha256": "",
+          "max_tris": 6000,
+          "tex_px": 512,
+          "max_bones": 64
+        },
+        "med": {
+          "url": "https://github.com/sahadat01832-del/freedom-smp-config/releases/download/models-v1/2b_med.glb",
+          "sha256": "",
+          "max_tris": 18000,
+          "tex_px": 1024,
+          "max_bones": 64
+        },
+        "high": {
+          "url": "https://github.com/sahadat01832-del/freedom-smp-config/releases/download/models-v1/2b_high.glb",
+          "sha256": "",
+          "max_tris": 35000,
+          "tex_px": 2048,
+          "max_bones": 64
+        }
+      },
+      "animations": {
+        "idle": "idle",
+        "walk": "walk",
+        "run": "run",
+        "jump": "jump",
+        "attack": "attack",
+        "sneak": "sneak",
+        "procedural_fallback": true
+      }
+    },
+    {
+      "id": "purple_night_npc",
+      "name": "Purple Night NPC",
+      "category": "npc",
+      "scale": 1.0,
+      "y_offset": 0.0,
+      "yaw_offset_deg": 0.0,
+      "fallback_2d_skin": "purplenight",
+      "fallback_2d_texture": "freedom:npc/purple_night",
+      "lod": {
+        "low": {
+          "url": "https://github.com/sahadat01832-del/freedom-smp-config/releases/download/models-v1/purple_night_npc_low.glb",
+          "sha256": "",
+          "max_tris": 6000,
+          "tex_px": 512,
+          "max_bones": 64
+        },
+        "med": {
+          "url": "https://github.com/sahadat01832-del/freedom-smp-config/releases/download/models-v1/purple_night_npc_med.glb",
+          "sha256": "",
+          "max_tris": 18000,
+          "tex_px": 1024,
+          "max_bones": 64
+        },
+        "high": {
+          "url": "https://github.com/sahadat01832-del/freedom-smp-config/releases/download/models-v1/purple_night_npc_high.glb",
+          "sha256": "",
+          "max_tris": 35000,
+          "tex_px": 2048,
+          "max_bones": 64
+        }
+      },
+      "animations": {
+        "idle": "idle",
+        "walk": "walk",
+        "run": "run",
+        "jump": "jump",
+        "attack": "attack",
+        "sneak": "sneak",
+        "procedural_fallback": true
+      }
+    },
+    {
+      "id": "mortal_blade",
+      "name": "Mortal Blade",
+      "category": "weapon",
+      "scale": 1.0,
+      "y_offset": 0.0,
+      "yaw_offset_deg": 0.0,
+      "fallback_2d_skin": "zhongli",
+      "fallback_2d_texture": "freedom:weapon/mortal_blade",
+      "lod": {
+        "low": {
+          "url": "https://github.com/sahadat01832-del/freedom-smp-config/releases/download/models-v1/mortal_blade_low.glb",
+          "sha256": "",
+          "max_tris": 6000,
+          "tex_px": 512,
+          "max_bones": 64
+        },
+        "med": {
+          "url": "https://github.com/sahadat01832-del/freedom-smp-config/releases/download/models-v1/mortal_blade_med.glb",
+          "sha256": "",
+          "max_tris": 18000,
+          "tex_px": 1024,
+          "max_bones": 64
+        },
+        "high": {
+          "url": "https://github.com/sahadat01832-del/freedom-smp-config/releases/download/models-v1/mortal_blade_high.glb",
+          "sha256": "",
+          "max_tris": 35000,
+          "tex_px": 2048,
+          "max_bones": 64
+        }
+      },
+      "animations": {
+        "idle": "idle",
+        "walk": "walk",
+        "run": "run",
+        "jump": "jump",
+        "attack": "attack",
+        "sneak": "sneak",
+        "procedural_fallback": true
+      }
+    },
+    {
+      "id": "thermal_katana",
+      "name": "Thermal Katana",
+      "category": "weapon",
+      "scale": 1.0,
+      "y_offset": 0.0,
+      "yaw_offset_deg": 0.0,
+      "fallback_2d_skin": "2bskin",
+      "fallback_2d_texture": "freedom:weapon/thermal_katana",
+      "lod": {
+        "low": {
+          "url": "https://github.com/sahadat01832-del/freedom-smp-config/releases/download/models-v1/thermal_katana_low.glb",
+          "sha256": "",
+          "max_tris": 6000,
+          "tex_px": 512,
+          "max_bones": 64
+        },
+        "med": {
+          "url": "https://github.com/sahadat01832-del/freedom-smp-config/releases/download/models-v1/thermal_katana_med.glb",
+          "sha256": "",
+          "max_tris": 18000,
+          "tex_px": 1024,
+          "max_bones": 64
+        },
+        "high": {
+          "url": "https://github.com/sahadat01832-del/freedom-smp-config/releases/download/models-v1/thermal_katana_high.glb",
+          "sha256": "",
+          "max_tris": 35000,
+          "tex_px": 2048,
+          "max_bones": 64
+        }
+      },
+      "animations": {
+        "idle": "idle",
+        "walk": "walk",
+        "run": "run",
+        "jump": "jump",
+        "attack": "attack",
+        "sneak": "sneak",
+        "procedural_fallback": true
+      }
+    }
+  ]
+}
