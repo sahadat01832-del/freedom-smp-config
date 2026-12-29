@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "manifest_version": "2026-12-28.3d.1",
+  "manifest_version": "2026-12-29.3d.2",
   "release_tag": "models-v1",
   "cache_root": "https://github.com/sahadat01832-del/freedom-smp-config/releases/download/models-v1",
   "models": [
@@ -16,21 +16,21 @@
       "lod": {
         "low": {
           "url": "https://github.com/sahadat01832-del/freedom-smp-config/releases/download/models-v1/chisa_low.glb",
-          "sha256": "",
+          "sha256": "3586e40ebd6e5bc938da9c11e4b8bca4bcf8fe75098b87ca9a13ef482e8079eb",
           "max_tris": 6000,
           "tex_px": 512,
           "max_bones": 64
         },
         "med": {
           "url": "https://github.com/sahadat01832-del/freedom-smp-config/releases/download/models-v1/chisa_med.glb",
-          "sha256": "",
+          "sha256": "d0c263bc8fa5d30f1420559ccc4c3a4cd02d460328491a595a5495d08667abbd",
           "max_tris": 18000,
           "tex_px": 1024,
           "max_bones": 64
         },
         "high": {
           "url": "https://github.com/sahadat01832-del/freedom-smp-config/releases/download/models-v1/chisa_high.glb",
-          "sha256": "",
+          "sha256": "a8f3dc7d40eb3cd5596c7bdb9f7d08f459518c4b5bd5e80150ce8b47b04d1058",
           "max_tris": 35000,
           "tex_px": 2048,
           "max_bones": 64
