@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "latest_version_code": 45,
-  "latest_version_name": "2.8.1",
+  "latest_version_code": 60,
+  "latest_version_name": "3.0.7",
   "min_supported_version_code": 1,
-  "direct_apk_url": "https://github.com/sahadat01832-del/freedom-smp-config/releases/download/v2.8.1/Freedom-SMP-Launcher-v2.8.1-arm64-v8a-release.apk",
-  "apk_download_url": "https://github.com/sahadat01832-del/freedom-smp-config/releases/download/v2.8.1/Freedom-SMP-Launcher-v2.8.1-arm64-v8a-release.apk",
-  "apk_sha256": "74f5314d16c2be4b927fbe0f46e2bb068505fa5d20183f02c04ed9eeac38b894",
-  "update_changelog": "Freedom SMP Launcher v2.8.1 (Android 45 / PC 48) — Fixed mannequin (Stage Waifus) & remote player skins (HTTPS upgrade + bundled WebPKI roots + resource-pack profile.body override + REMOTE_SKINS relay fallback), fixed Android ARM64 CI disk space, and includes all v2.5.3 Vivo/PowerVR fixes and v2.8.0 PC FPS/shader upgrades.",
+  "direct_apk_url": "https://github.com/sahadat01832-del/freedom-smp-config/releases/download/v3.0.7/Freedom-SMP-Launcher-v3.0.7-arm64-v8a-release.apk",
+  "apk_download_url": "https://github.com/sahadat01832-del/freedom-smp-config/releases/download/v3.0.7/Freedom-SMP-Launcher-v3.0.7-arm64-v8a-release.apk",
+  "apk_sha256": "71ed7145ba22bca3b55ecbb3b3d88c2789de0bb2d4504d9d338010c6e4830023",
+  "update_changelog": "Freedom SMP Launcher v3.0.7 (code 60) \u2014 Auto-LOD 3D .glb avatars + 2D fallback skins, 60-120 FPS pipeline & Fast shaders, live Perf Profiler & /perf telemetry, Freedom Midnight UI, and Windows AV-lock & desktop GPU fixes.",
   "maintenance": false,
   "maintenance_message": "Freedom SMP server maintenance cholche. Kisu somoy por abar try korun!",
-  "announcement": "Freedom SMP v2.8.1 is live for Android ARM64, Windows x64, and Linux x64! Fixes NPC/Waifu & remote player skins plus smooth shader upgrades.",
+  "announcement": "Freedom SMP v3.0.7 is live for Android ARM64, Windows x64 & Linux x64! Fixes Windows antivirus unpack locks, desktop GPU queue leaks & low-RAM iGPU FPS, plus Dark Gothic Sky Spawn & Chisa Guide NPC.",
   "security_api_url": "udp://lotion-withstand.tun.ply.gg:55722",
   "security_udp_host": "lotion-withstand.tun.ply.gg",
   "security_udp_port": 55722,
@@ -25,10 +25,10 @@
       "pinned": true
     }
   ],
-  "pc_version": "2.8.1",
-  "pc_windows_url": "https://github.com/sahadat01832-del/freedom-smp-config/releases/download/v2.8.1/Freedom-SMP-Launcher-v2.8.1-windows-x64.zip",
-  "pc_linux_url": "https://github.com/sahadat01832-del/freedom-smp-config/releases/download/v2.8.1/Freedom-SMP-Launcher-v2.8.1-linux-x64.tar.gz",
-  "pc_windows_sha256": "40c75c580189a3f61b173b4a346e7b5850d26bff8e3ac6eb272d96d31b577567",
-  "pc_linux_sha256": "3fae2267689834dd4175bbf22a3207e6fcc49a13ee835c2f320922694b7ab3b0",
-  "pc_changelog": "Freedom SMP Launcher PC Edition v2.8.1 (Windows x64 & Linux x64 glibc 2.35+) — Fixed desktop 150->30 FPS stutter (GPU queue cap + Smooth VSync default), live Shaders tab inside Freedom Hub with Walk Shake (View Bobbing) & Frame Pacing switcher, peak frame-time ms pill, HTTPS+WebPKI skins & 1-click Mojang downloader."
+  "pc_version": "3.0.7",
+  "pc_windows_url": "https://github.com/sahadat01832-del/freedom-smp-config/releases/download/v3.0.7/Freedom-SMP-Launcher-v3.0.7-windows-x64.zip",
+  "pc_linux_url": "https://github.com/sahadat01832-del/freedom-smp-config/releases/download/v3.0.7/Freedom-SMP-Launcher-v3.0.7-linux-x64.tar.gz",
+  "pc_windows_sha256": "82499ebc5447b5baa1fafdd43cb8765e233a193b681f41464eabfe3cca14aa0d",
+  "pc_linux_sha256": "45877cde4475f7ebdf15388df5d8f7908a63913c906a9356942d275967e58a71",
+  "pc_changelog": "Freedom SMP Launcher PC Edition v3.0.7 (Windows x64 & Linux x64) \u2014 Bulletproof Windows AV-lock (os error 5) zero-copy activation, fixed desktop GPU in_flight queue leak, stock Horizon non-Fifo latency=3, 100% native 4GB Safe / MAX FPS presets, persistent shared PC resources (%LOCALAPPDATA%/FreedomSMP), and live Perf Profiler."
 }
