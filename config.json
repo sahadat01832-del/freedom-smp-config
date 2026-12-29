@@ -6,7 +6,7 @@
   "direct_apk_url": "https://github.com/sahadat01832-del/freedom-smp-config/releases/download/v3.0.7/Freedom-SMP-Launcher-v3.0.7-arm64-v8a-release.apk",
   "apk_download_url": "https://github.com/sahadat01832-del/freedom-smp-config/releases/download/v3.0.7/Freedom-SMP-Launcher-v3.0.7-arm64-v8a-release.apk",
   "apk_sha256": "71ed7145ba22bca3b55ecbb3b3d88c2789de0bb2d4504d9d338010c6e4830023",
-  "update_changelog": "Freedom SMP Launcher v3.0.7 (code 60) \u2014 Auto-LOD 3D .glb avatars + 2D fallback skins, 60-120 FPS pipeline & Fast shaders, live Perf Profiler & /perf telemetry, Freedom Midnight UI, and Windows AV-lock & desktop GPU fixes.",
+  "update_changelog": "Freedom SMP Launcher v3.0.7 (code 60) \u2014 Auto-LOD 3D .glb avatars + 2D fallback skins, 60-120 FPS pipeline & TBDR Fast shader overhaul, live Perf Profiler & /perf telemetry, Freedom Midnight UI, and all Windows AV-lock & desktop GPU latency fixes.",
   "maintenance": false,
   "maintenance_message": "Freedom SMP server maintenance cholche. Kisu somoy por abar try korun!",
   "announcement": "Freedom SMP v3.0.7 is live for Android ARM64, Windows x64 & Linux x64! Fixes Windows antivirus unpack locks, desktop GPU queue leaks & low-RAM iGPU FPS, plus Dark Gothic Sky Spawn & Chisa Guide NPC.",
