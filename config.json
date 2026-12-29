@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "latest_version_code": 60,
-  "latest_version_name": "3.0.7",
+  "latest_version_code": 61,
+  "latest_version_name": "3.0.8",
   "min_supported_version_code": 1,
-  "direct_apk_url": "https://github.com/sahadat01832-del/freedom-smp-config/releases/download/v3.0.7/Freedom-SMP-Launcher-v3.0.7-arm64-v8a-release.apk",
-  "apk_download_url": "https://github.com/sahadat01832-del/freedom-smp-config/releases/download/v3.0.7/Freedom-SMP-Launcher-v3.0.7-arm64-v8a-release.apk",
-  "apk_sha256": "71ed7145ba22bca3b55ecbb3b3d88c2789de0bb2d4504d9d338010c6e4830023",
-  "update_changelog": "Freedom SMP Launcher v3.0.7 (code 60) \u2014 Auto-LOD 3D .glb avatars + 2D fallback skins, 60-120 FPS pipeline & TBDR Fast shader overhaul, live Perf Profiler & /perf telemetry, Freedom Midnight UI, and all Windows AV-lock & desktop GPU latency fixes.",
+  "direct_apk_url": "https://github.com/sahadat01832-del/freedom-smp-config/releases/download/v3.0.8/Freedom-SMP-Launcher-v3.0.8-arm64-v8a-release.apk",
+  "apk_download_url": "https://github.com/sahadat01832-del/freedom-smp-config/releases/download/v3.0.8/Freedom-SMP-Launcher-v3.0.8-arm64-v8a-release.apk",
+  "apk_sha256": "119d79e996a21cc286882d40f13739c97266d192bb28d396208c3eb4a1f1c520",
+  "update_changelog": "Freedom SMP Launcher v3.0.8 (code 61) \u2014 Vulkan multi-draw on budget GPUs, Low preset defaults for entry GPUs (Adreno 610/619), live adaptive frame governor scale overrides, spectral noise cancellation (nativeSetNoiseCancel), and hardened external voice reconnect/jitter buffering.",
   "maintenance": false,
   "maintenance_message": "Freedom SMP server maintenance cholche. Kisu somoy por abar try korun!",
-  "announcement": "Freedom SMP v3.0.7 is live for Android ARM64, Windows x64 & Linux x64! Fixes Windows antivirus unpack locks, desktop GPU queue leaks & low-RAM iGPU FPS, plus Dark Gothic Sky Spawn & Chisa Guide NPC.",
+  "announcement": "Freedom SMP v3.0.8 is live for Android ARM64, Windows (x64 & ARM64) & Linux (x64 & ARM64)! Big low-end GPU FPS gains, spectral voice noise cancellation, PC 4-6 GB Auto Lite profile, and hardened updates.",
   "security_api_url": "udp://lotion-withstand.tun.ply.gg:55722",
   "security_udp_host": "lotion-withstand.tun.ply.gg",
   "security_udp_port": 55722,
@@ -25,10 +25,14 @@
       "pinned": true
     }
   ],
-  "pc_version": "3.0.7",
-  "pc_windows_url": "https://github.com/sahadat01832-del/freedom-smp-config/releases/download/v3.0.7/Freedom-SMP-Launcher-v3.0.7-windows-x64.zip",
-  "pc_linux_url": "https://github.com/sahadat01832-del/freedom-smp-config/releases/download/v3.0.7/Freedom-SMP-Launcher-v3.0.7-linux-x64.tar.gz",
-  "pc_windows_sha256": "82499ebc5447b5baa1fafdd43cb8765e233a193b681f41464eabfe3cca14aa0d",
-  "pc_linux_sha256": "45877cde4475f7ebdf15388df5d8f7908a63913c906a9356942d275967e58a71",
-  "pc_changelog": "Freedom SMP Launcher PC Edition v3.0.7 (Windows x64 & Linux x64) \u2014 Bulletproof Windows AV-lock (os error 5) zero-copy activation, fixed desktop GPU in_flight queue leak, stock Horizon non-Fifo latency=3, 100% native 4GB Safe / MAX FPS presets, persistent shared PC resources (%LOCALAPPDATA%/FreedomSMP), and live Perf Profiler."
+  "pc_version": "3.0.8",
+  "pc_windows_url": "https://github.com/sahadat01832-del/freedom-smp-config/releases/download/v3.0.8/Freedom-SMP-Launcher-v3.0.8-windows-x64.zip",
+  "pc_windows_arm64_url": "https://github.com/sahadat01832-del/freedom-smp-config/releases/download/v3.0.8/Freedom-SMP-Launcher-v3.0.8-windows-arm64.zip",
+  "pc_linux_url": "https://github.com/sahadat01832-del/freedom-smp-config/releases/download/v3.0.8/Freedom-SMP-Launcher-v3.0.8-linux-x64.tar.gz",
+  "pc_linux_arm64_url": "https://github.com/sahadat01832-del/freedom-smp-config/releases/download/v3.0.8/Freedom-SMP-Launcher-v3.0.8-linux-arm64.tar.gz",
+  "pc_windows_sha256": "7bda5f6181240efb52ab0330b97ec1522550dffa03b0475f8bc43e6c2387fc79",
+  "pc_windows_arm64_sha256": "a4892d3eab62e022647b08d6f5d0481062dfed226bb5e466a2c5b88b4a7706d0",
+  "pc_linux_sha256": "20fff97685088f0269d78f839aba2f5eab6ae920b066669df2cd0a13cc121fe1",
+  "pc_linux_arm64_sha256": "577451d5060e87bcd8a5c2aab3206def0f6fe868bded0f26ffff709fd32f8463",
+  "pc_changelog": "Freedom SMP Launcher PC Edition v3.0.8 (Windows x64/ARM64 & Linux x64/ARM64) \u2014 4-6 GB Auto Lite profile with shadowless Fast shader (100% scale, RD 6, entity culling), hardened SHA-256 updater with 2 GB ZIP cap, and improved external voice reconnect/jitter buffering."
 }
