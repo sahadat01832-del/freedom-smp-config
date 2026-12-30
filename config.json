@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "latest_version_code": 65,
-  "latest_version_name": "3.0.12",
+  "latest_version_code": 66,
+  "latest_version_name": "3.0.13",
   "min_supported_version_code": 1,
-  "direct_apk_url": "https://github.com/sahadat01832-del/freedom-smp-config/releases/download/v3.0.12/Freedom-SMP-Launcher-v3.0.12-arm64-v8a-release.apk",
+  "direct_apk_url": "https://github.com/sahadat01832-del/freedom-smp-config/releases/download/v3.0.13/Freedom-SMP-Launcher-v3.0.13-arm64-v8a-release.apk",
   "apk_download_url": "https://github.com/sahadat01832-del/freedom-smp-config/releases/download/v3.0.11/Freedom-SMP-Launcher-v3.0.11-arm64-v8a-release.apk",
-  "apk_sha256": "3287a6f2527c3593ce48cfb47935b53f59bf5ee76edacee61f41511f2af2339a",
+  "apk_sha256": "cb99282ef4f3881a7be2ca241a61d1222ac0dc95339bc053568b9f62da9dea9c",
   "update_changelog": "Freedom SMP Launcher v3.0.11 (code 63) \u2014 Zero-fail voice auto-connect (3x UDP retry, /voice fallback, receive-only mode), Unisoc/Mali-G57 multi-draw & stall fix, Android 8.0+ (minSdk 26) + 16 KB page-size support, arm64-v8a + armeabi-v7a APKs, and fresh CI libpumpkin_voice.so.",
   "maintenance": false,
   "maintenance_message": "Freedom SMP server maintenance cholche. Kisu somoy por abar try korun!",
@@ -39,8 +39,8 @@
   "pc_macos_arm64_sha256": "e382346efcc1416c044ebc8c03d17b36349189125ea6d4e4e64b1d6484857a6d",
   "pc_macos_x64_sha256": "0fab40ab57973f86bb46dbba15e95fb64a191b5896d1ec9dbd7beb23d738f3b9",
   "pc_changelog": "Freedom SMP Launcher PC Edition v3.0.11 (Windows x64/ARM64 & Linux x64/ARM64; macOS remains v3.0.11 pending runner availability) \u2014 Zero-fail voice auto-connect (3x UDP retry, /voice fallback, receive-only mode), Unisoc/Mali-G57 fix, and 80 ms jitter buffer + PLC.",
-  "direct_apk_armv7_url": "https://github.com/sahadat01832-del/freedom-smp-config/releases/download/v3.0.12/Freedom-SMP-Launcher-v3.0.12-armeabi-v7a-release.apk",
-  "apk_armv7_sha256": "2e881ee7727c74b41d87680cf878fcc34ce5b446528b5a3417e3d4aae1567170",
-  "apk_size_bytes": 78679255,
-  "apk_armv7_size_bytes": 58947962
+  "direct_apk_armv7_url": "https://github.com/sahadat01832-del/freedom-smp-config/releases/download/v3.0.13/Freedom-SMP-Launcher-v3.0.13-armeabi-v7a-release.apk",
+  "apk_armv7_sha256": "1dcbad76572de0a5799c83d99726ea910edabaf5b9edefcbeccedf9c88a2e940",
+  "apk_size_bytes": 78728414,
+  "apk_armv7_size_bytes": 58947967
 }
