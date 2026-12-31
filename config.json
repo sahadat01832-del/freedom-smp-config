@@ -42,5 +42,8 @@
   "direct_apk_armv7_url": "https://github.com/sahadat01832-del/freedom-smp-config/releases/download/v3.0.16/Freedom-SMP-Launcher-v3.0.16-armeabi-v7a-release.apk",
   "apk_armv7_sha256": "66a80a27a918ea34dfff96c8ec88c75c2bc1431f702fc8e61008b946329125c1",
   "apk_size_bytes": 78728405,
-  "apk_armv7_size_bytes": 58947963
+  "apk_armv7_size_bytes": 58947963,
+  "kill_switch": false,
+  "kill_switch_message": "This Freedom SMP version is disabled. Please update to the latest version.",
+  "force_update": false
 }
