@@ -39,10 +39,10 @@
   "pc_macos_arm64_sha256": "4e9e24a06174b8c633f7680e1020a64bb869dacb01bf2e744ccef4264b7c21f0",
   "pc_macos_x64_sha256": "0e1f2135eaebfb02665e9700f73971114b8614866b62bf41fa6b4f7df06697e9",
   "pc_changelog": "Freedom SMP Launcher PC Edition v3.0.19 \u2014 Windows WASAPI audio freeze fix, auto log & freeze-watchdog upload, live update progress bar, and all 6 desktop platforms updated.",
-  "direct_apk_armv7_url": "https://github.com/sahadat01832-del/freedom-smp-config/releases/download/v3.0.19/Freedom-SMP-Launcher-v3.0.19-armeabi-v7a-release.apk",
-  "apk_armv7_sha256": "5bfbd7abe1e86e50d39f9ce3098c4ae2cafaf43b9d2bfd94ca3a748d4fe332a6",
+  "direct_apk_armv7_url": "https://github.com/sahadat01832-del/freedom-smp-config/releases/download/v3.0.20/Freedom-SMP-Launcher-v3.0.20-armeabi-v7a-release.apk",
+  "apk_armv7_sha256": "e497064e64c3ce7231c1ea76642219f182035f9699554fe5cb60db7bc065e060",
   "apk_size_bytes": 78990422,
-  "apk_armv7_size_bytes": 59209307,
+  "apk_armv7_size_bytes": 59209303,
   "kill_switch": false,
   "kill_switch_message": "This Freedom SMP version is disabled. Please update to the latest version.",
   "force_update": false
